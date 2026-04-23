@@ -1,127 +1,119 @@
-<!--document type declaration(version of html)-->
-<!DOCTYPE html>
-<!--the root element-->
+<!--1. document type declaration (version of html) -->
+<!doctype html>
+<!--2. the root element -->
 <html lang="en">
-<!--head element-->
+<!--3. head -->
 
 <head>
-    <!--meta elements-->
-    <meta charset="UTF-8">
-    <meta name="Natalia Muthanga" content="BBIT">
+    <!--4. meta elements -->
+    <meta charset="utf-8">
+    <meta name="author" content="BBIT">
     <meta name="description"
-        content="GTA 6 is an upcoming action-adventure game developed by Rockstar North and published by Rockstar Games. It is the sixth main installment in the Grand Theft Auto series and the successor to Grand Theft Auto V. 
-        The game is set in a fictional city based on Miami, Florida, and is expected to feature a large open world for players to explore. GTA 6 has been highly anticipated by fans of the series, and while there have been many rumors and speculations about its release date and features, no official announcements have been made by Rockstar Games as of now.">
+        content="Your ultimate GTA 6 fan page featuring the latest news, trailers, gameplay details, map leaks, characters, release updates, and community discussions for Grand Theft Auto VI. Stay updated with everything GTA 6">
     <meta name="keywords"
-        content="GTA 6,Grand Theft Auto VI,Rockstar Games,Open world,Action-adventure,Crime game,Vice City,Next-gen graphics,Story mode,Multiplayer">
-    <!--title element-->
+        content="GTA 6, Grand Theft Auto VI, GTA VI, GTA 6 news, GTA 6 trailer, GTA 6 gameplay, GTA 6 release date, Rockstar Games, Vice City, GTA 6 map, GTA 6 characters, GTA 6 leaks, GTA 6 updates, GTA 6 fan page, Grand Theft Auto 6">
+    <!--5. title -->
     <title>GTA VI</title>
-    <!--other elements that go here: styles,scripts,favicon-->
+    <!-- other elements that go here-->
+    <!-- styles, scripts, favicon -->
 </head>
-<!--body element-->
+
 
 <body>
-    <!-- Add header semantic tag -->
-    <!-- Add main heading -->
-    <!-- Make "Rockstar Games" bold -->
+    
+    <header>
+        <h1>Grand Theft Auto VI</h1>
+        <p>
+            The next generation open-world crime game by
+            <b>Rockstar Games</b>.
+        </p>
+    </header>
 
-    Grand Theft Auto VI
-
-    The next generation open-world crime game by Rockstar Games.
-
-    <!-- Add navigation semantic tag -->
-    <!-- Convert items into an unordered list -->
-    <!-- Wrap each item in a link -->
-    <!-- Add id links pointing to sections -->
-
-    Navigation
-
-    About GTA 6
-
-    Features
-
-    Characters
+    <nav>
+        <ul>
+            <li>
+                <!--the link can be internal(another section on the same page)
+                or
+                external(different page on the same site or different page on another site.)
+                -->
+                <a href="#about">
+                    About GTA 6</a>
+            </li><!--list item-->
+            <li>
+                <a href="#features">Features</a>
+            </li>
+            <li>
+                <a href="#characters">Characters</a>
+            </li>
+            <li>
+                <a href="https://www.rockstargames.com/games/V" target="_blank">
+                    Official page</a>
+            </li>
+        </ul>
+    </nav>
 
     <!-- Add main semantic tag -->
+    <main>
+        <section id="about">
+            <h2>About the Game</h2>
+            <p>
+                <b>GTA 6</b> is expected to take players back to <i>Vice City</i> with a massive open world, new
+                characters, and improved gameplay
+                mechanics.
+            </p>
+        </section>
 
-    <!-- Add section with id="about" -->
-    <!-- Add section heading -->
-    <!-- Add paragraphs -->
-    <!-- Make "GTA 6" bold -->
-    <!-- Make "Vice City" italic -->
-    <!-- Add title attribute to second paragraph -->
+        <section id="features">
+            <h2>Expected Features</h2>
 
-    About the Game
+            <h4>Gameplay Features</h4>
+            <ul>
+                <li>Open world exploration</li>
+                <li>Dynamic weather system</li>
+                <li>Multiple playable characters</li>
+                <li>Improved AI</li>
+            </ul>
 
-    GTA 6 is expected to take players back to Vice City with a massive open world, new characters, and improved gameplay
-    mechanics.
+            <h4>New Improvements</h4>
+            <ol>
+                <li>Better graphics</li>
+                <li>Larger map</li>
+                <li>Realistic NPC behavior</li>
+                <li>Enhanced vehicles</li>
+            </ol>
+        </section>
 
-    This paragraph includes an example of an attribute (tooltip text).
+        <section id="characters">
+            <h2>Main Characters</h2>
 
-    <!-- Add section with id="features" -->
-    <!-- Add subsection headings -->
-    <!-- Convert first group into unordered list -->
-    <!-- Convert second group into ordered list -->
-
-    Expected Features
-
-    Gameplay Features
-
-    Open world exploration
-
-    Dynamic weather system
-
-    Multiple playable characters
-
-    Improved AI
-
-
-    New Improvements
-
-    Better graphics
-
-    Larger map
-
-    Realistic NPC behavior
-
-    Enhanced vehicles
-
-    <!-- Add section with id="characters" -->
-    <!-- Use article tag for each character -->
-    <!-- Add headings for names -->
-    <!-- Add paragraphs -->
-    <!-- Make "first female protagonists" bold -->
-    <!-- Make "Bonnie and Clyde" italic -->
-
-    Main Characters
-
-    Lucia
-
-    Lucia is one of the first female protagonists in GTA history. She is known for her bold personality and criminal
-    background.
-
-
-    Jason
-
-    Jason partners with Lucia in a story inspired by Bonnie and Clyde-style adventures.
-
-    <!-- Add section for image -->
-    <!-- Add image tag below -->
-    <!-- Use src attribute -->
-    <!-- Use alt attribute -->
-    <!-- Use width attribute -->
-
-    Game Preview
-
-    GTA 6 Logo image
-
-    <!-- Close main semantic tag -->
+            <article>
+                <h5>Lucia</h5>
+                <p>
+                    Lucia is one of the <b>first female protagonists</b> in GTA history. She is known for her bold
+                    personality and criminal
+                    background.
+                </p>
+            </article>
+            <article>
+                <h5>Jason</h5>
+                <p>
+                    Jason partners with Lucia in a story inspired by
+                    <i>Bonnie and Clyde</i>-style adventures.
+                </p>
+            </article>
+        </section>
+        <section id="logo">
+            <h2>Game Preview</h2>
+            <img src="https://www.rockstargames.com/VI/_next/image?url=%2FVI%2F_next%2Fstatic%2Fmedia%2FJason_and_Lucia_01_With_Logos_landscape.8596f77a.jpg&w=3840&q=75"
+                alt="GTA 6 Logo image" width="50%">
+        </section>
+    </main>
 
     <!-- Add footer semantic tag -->
-    <!-- Wrap content in paragraph -->
-    <!-- Add horizontal rule above footer -->
-
-    © 2026 GTA 6 Fan Page | Created for HTML Learning
-
+    <footer>
+        <hr>
+        <p>© 2026 GTA 6 Fan Page | Created for HTML Learning</p>
+    </footer>
 </body>
 
 </html>
