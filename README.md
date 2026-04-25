@@ -26,15 +26,15 @@ php/
     <tr>
       <td><b>Information</b></td>
       <td width="50%" rowspan="4">
-        <img alt="Photo" src="assets/images/REPLACE_WITH_IMAGE_NAME.EXT" />
+        <img alt="Photo" src="assets/images/my_image.jpg" />
       </td>
     </tr>
     <tr>
       <td>
         <ul>
-          <li>YOUR_PREFERRED_NAME (How should I call you)</li>
-          <li>YOUR_STRATHMORE_Admission_number</li>
-          <li>YOUR_STRATHMORE_EMAIL</li>
+          <li>Natalia Muthanga</li>
+          <li>221124</li>
+          <li>muthanga.natalia@strathmore.edu</li>
         </ul>
       </td>
     </tr>
