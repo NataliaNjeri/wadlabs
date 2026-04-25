@@ -20,7 +20,7 @@ php/
 
 ## The Adventurer (Me)
 
-<h2 align="center">YOUR_NAME</h2>
+<h2 align="center">Natalia Muthanga</h2>
 <table>
   <tbody>
     <tr>
