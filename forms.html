@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms 101</title>
+</head>
+
+<body>
+    <section id="simple_form">
+        <h2>Simple form</h2>
+        <!--form element-->
+        <form method="post" action="process.php" enctype="multipart/form-data" id="simple_form" name="simple-form"
+            class="forms">
+            <div class="form-group">
+                <label for="username">Username:</label>
+                <input type="text" name="username" id="username">
+            </div>
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input type="password" name="password" id="password">
+            </div>
+            <div class="form-group">
+                <input type="submit" name="login" value="Login">
+                <input type="reset" name="reset" value="Clear">
+            </div>
+    </section>
+    <section id="chicken-recipe-form">
+        <h2>Chicken Recipe Form</h2>
+
+        <div class="form-group">
+            <label for="recipe-title">Recipe Title:</label>
+            <input type="text" name="recipe-title" id="recipe-title" required>
+        </div>
+        <div class="form-group">
+            <label for="dry-ingredients">Dry Ingredients:</label>
+            <input type="checkbox" name="dry-ingredients" id="dry-ingredients" value="salt" required>Salt
+            <input type="checkbox" name="dry-ingredients" id="dry-ingredients" value="Cayenne" required>Cayenne
+            <input type="checkbox" name="dry-ingredients" id="dry-ingredients" value="thyme" required>Thyme
+        </div>
+        <div class="form-group">
+            <label for="grilled">Grilled:</label>
+            <input name="grilled" id="grilled-no" value="0" type="radio"> No
+            <input name="grilled" id="grilled-yes" value="1" type="radio"> Yes
+        </div>
+        <div class="form-group">
+            <label for="steps">Steps:</label>
+            <textarea name="steps" id="steps"></textarea \n>
+            <input type="submit" name="submit" value="Submit">
+            <input type="reset" name="reset" value="Reset">
+        </div>
+        </form>
+    </section>
+</body>
+
+</html>
