@@ -16,13 +16,27 @@
     <title>GTA VI</title>
     <!-- other elements that go here-->
     <!-- styles, scripts, favicon -->
+     <style>
+         h1 {
+            /* declaration */
+            color:blue;
+            font-size:48px;
+        }
+        .section-heading{
+            color: green;
+        }
+        #about{
+            background-color: lightgray;
+        }
+     </style>
+   <link rel ="stylesheet" href="css/style.css">
 </head>
 
 
 <body>
     
-    <header>
-        <h1>Grand Theft Auto VI</h1>
+    <header style="background-color: lightcoral;">
+        <h1 name="title">Grand Theft Auto VI</h1>
         <p>
             The next generation open-world crime game by
             <b>Rockstar Games</b>.
@@ -54,8 +68,8 @@
 
     <!-- Add main semantic tag -->
     <main>
-        <section id="about">
-            <h2>About the Game</h2>
+        <section id="about" name="about">
+            <h2 class="section-heading">About the Game</h2>
             <p>
                 <b>GTA 6</b> is expected to take players back to <i>Vice City</i> with a massive open world, new
                 characters, and improved gameplay
@@ -64,7 +78,7 @@
         </section>
 
         <section id="features">
-            <h2>Expected Features</h2>
+            <h2 class="section-heading">Expected Features</h2>
 
             <h4>Gameplay Features</h4>
             <ul>
@@ -84,7 +98,7 @@
         </section>
 
         <section id="characters">
-            <h2>Main Characters</h2>
+            <h2 class="section-heading">Main Characters</h2>
 
             <article>
                 <h5>Lucia</h5>
@@ -103,7 +117,7 @@
             </article>
         </section>
         <section id="logo">
-            <h2>Game Preview</h2>
+            <h2 class="section-heading">Game Preview</h2>
             <img src="https://www.rockstargames.com/VI/_next/image?url=%2FVI%2F_next%2Fstatic%2Fmedia%2FJason_and_Lucia_01_With_Logos_landscape.8596f77a.jpg&w=3840&q=75"
                 alt="GTA 6 Logo image" width="50%">
         </section>
