@@ -173,7 +173,8 @@ section:hover {
     border-left-color: var(--col-cyan);
 }
 
-p, h4 {
+p,
+h4 {
     color: var(--col-cream);
 }
 
@@ -217,18 +218,30 @@ main ol li::marker {
     color: var(--col-coral);
 }
 
-img{
-    max-width:100%;
+img {
+    max-width: 100%;
     border-radius: 10px;
 }
 
-footer{
+footer {
     text-align: center;
 }
-footer p{
+
+footer p {
     color: var(--col-muted);
 }
 
-hr{
+hr {
     border: 1px solid var(--col-cyan);
+}
+
+/*characters grid*/
+.characters-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+article h4 {
+    border-bottom: 2px solid var(--col-coral);
 }

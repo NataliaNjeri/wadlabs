@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body{
+            margin:0;
+            /*relative unit*/
+            height: 100vh;
+            font-size: 24px;
+        }
+        .container{
+            display: grid;
+            grid-template-columns: 100px 1fr 100px;
+            grid-template-rows: 80px 1fr 40px;
+            grid-template-areas: 
+            "header header header"
+            "l-side main r-side"
+            "footer footer footer";
+            gap:8px;
+            padding: 8px;
+        }
+        header{
+            grid-area: header;
+            background-color: pink;
+        }
+        #left{
+            grid-area: l-side;
+            background-color: lightblue;
+        }
+        main{
+            grid-area: main;
+            background-color: lightgray;
+            height: 70vh;
+        }
+        #right{
+            grid-area: r-side;
+            background-color: lightgreen;
+        }
+        footer{
+            grid-area: footer;
+            background-color: lightcoral;
+        }
+
+    </style>
+    <title>Grid Demo</title>
+</head>
+<body>
+    <div class="container">
+        <header>
+            Header
+        </header>
+        <aside id="left">Left Aside</aside>
+        <main>Main</main>
+        <aside id="right">Right Aside</aside>
+        <footer>Footer</footer>
+    </div>
+</body>
+</html>
