@@ -7,11 +7,124 @@ const university = "Strathmore";
 //course = "BCOM";
 // university = "Daystar"; // This will cause an error because const cannot be reassigned
 
-if(true){
-    let time = "11:30";
-    var day = "4th";
-    const year = 2026;
+
+/** 
+*
+* @param {int} height 
+ * @param {int} width 
+ * @returns {int} area
+ */
+function calculateArea(height, width){
+    if(height==null)
+        console.log("Height is missing")
+    else if(width==null){
+        console.log("Width is missing")
+}else{
+    let area=height*width;
+    return area;
 }
-console.log(time);
-console.log(day);
-console.log(year);
+  
+    //console.log("function CalculateArea ");
+//alert("Function called/executed");
+}
+//execution-called
+console.log(calculateArea(5, 10))
+console.log(calculateArea(5))
+console.log(calculateArea())
+
+const add=function(number_1, number_2){
+    return number_1+number_2;
+}
+console.log(add(4, 2))
+const multiply=(x,y)=>{return x*y}
+console.log(multiply(4, 2))
+
+
+/**Javascript arrays (stores related data) */
+const scores = [45, 56, 67, 67, 78];
+//access 78
+console.log(scores[4]);
+//access 67
+console.log(scores[2]);
+//access 45
+console.log(scores[0]);
+//access 56
+console.log(scores[1]);
+
+let students_name=["omondi","wafula","kiprotich","nyambane","toipan"];
+
+//print out kiprotich on the console window
+console.log(students_name[2])
+
+let governors = [
+    [47, "Johnson Sakaja"],
+    [1, "Abdullswamad Sherrif"],
+    [21, "Irungu Kang'ata"]
+];
+
+//the governor of county number one is Abdullswamad Sherrif
+console.log("The governor of county number ",governors[1][0]," is ",governors[1][1]);
+
+let doubled = scores.map(x=>x*2);//multiply each score by 2
+console.log(doubled);
+
+//properties
+//the class has j students
+console.log("The classs has ",students_name.length," students");
+console.log("Kenya has ",governors.length," governors");
+
+//for in
+for(let index in scores){
+    console.log(scores[index]);
+}
+
+//for of
+for (let score of scores){
+    console.log(score);
+}
+
+//for each
+scores.forEach(function(score){
+    console.log("score: ",score);
+});
+
+const student = {
+    name: "Alice",
+    age: 20,
+    passed: true,
+    grade: "A",
+    "admission number": 221124,
+    course: "BBIT",
+    group: "2A",
+    attendance: 20,
+    addAttendance: function(){
+        this.attendance +=1;
+    }
+};
+//accessing items
+console.log("My name is ",student.name," from ",student["admission number"]," univeristy");
+
+//a method in the object 
+student.addAttendance();
+console.log(student.attendance);
+
+let bbit_2b = [
+    {adm: 216298, name: "Angel"},
+    {adm: 345678, name: "Joy"},
+    {adm: 222204, name: "Anisa"},
+    {adm: 220678, name: "Neema"}
+];
+
+//print out the names of all students in bbit 2b using a loop
+bbit_2b.forEach(function(student){
+    console.log("Student: ",student.name);
+});
+
+//getting the keys of an objects as an array
+console.log(student.keys())
+
+//getting the values of an object as an array
+console.log(student.values())
+
+//getting both keys and values of an object as an array
+console.log(student.entries())
