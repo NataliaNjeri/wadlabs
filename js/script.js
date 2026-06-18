@@ -14,29 +14,29 @@ const university = "Strathmore";
  * @param {int} width 
  * @returns {int} area
  */
-function calculateArea(height, width){
-    if(height==null)
+function calculateArea(height, width) {
+    if (height == null)
         console.log("Height is missing")
-    else if(width==null){
+    else if (width == null) {
         console.log("Width is missing")
-}else{
-    let area=height*width;
-    return area;
-}
-  
+    } else {
+        let area = height * width;
+        return area;
+    }
+
     //console.log("function CalculateArea ");
-//alert("Function called/executed");
+    //alert("Function called/executed");
 }
 //execution-called
 console.log(calculateArea(5, 10))
 console.log(calculateArea(5))
 console.log(calculateArea())
 
-const add=function(number_1, number_2){
-    return number_1+number_2;
+const add = function (number_1, number_2) {
+    return number_1 + number_2;
 }
 console.log(add(4, 2))
-const multiply=(x,y)=>{return x*y}
+const multiply = (x, y) => { return x * y }
 console.log(multiply(4, 2))
 
 
@@ -51,7 +51,7 @@ console.log(scores[0]);
 //access 56
 console.log(scores[1]);
 
-let students_name=["omondi","wafula","kiprotich","nyambane","toipan"];
+let students_name = ["omondi", "wafula", "kiprotich", "nyambane", "toipan"];
 
 //print out kiprotich on the console window
 console.log(students_name[2])
@@ -63,29 +63,29 @@ let governors = [
 ];
 
 //the governor of county number one is Abdullswamad Sherrif
-console.log("The governor of county number ",governors[1][0]," is ",governors[1][1]);
+console.log("The governor of county number ", governors[1][0], " is ", governors[1][1]);
 
-let doubled = scores.map(x=>x*2);//multiply each score by 2
+let doubled = scores.map(x => x * 2);//multiply each score by 2
 console.log(doubled);
 
 //properties
 //the class has j students
-console.log("The classs has ",students_name.length," students");
-console.log("Kenya has ",governors.length," governors");
+console.log("The classs has ", students_name.length, " students");
+console.log("Kenya has ", governors.length, " governors");
 
 //for in
-for(let index in scores){
+for (let index in scores) {
     console.log(scores[index]);
 }
 
 //for of
-for (let score of scores){
+for (let score of scores) {
     console.log(score);
 }
 
 //for each
-scores.forEach(function(score){
-    console.log("score: ",score);
+scores.forEach(function (score) {
+    console.log("score: ", score);
 });
 
 const student = {
@@ -97,27 +97,27 @@ const student = {
     course: "BBIT",
     group: "2A",
     attendance: 20,
-    addAttendance: function(){
-        this.attendance +=1;
+    addAttendance: function () {
+        this.attendance += 1;
     }
 };
 //accessing items
-console.log("My name is ",student.name," from ",student["admission number"]," univeristy");
+console.log("My name is ", student.name, " from ", student["admission number"], " univeristy");
 
 //a method in the object 
 student.addAttendance();
 console.log(student.attendance);
 
 let bbit_2b = [
-    {adm: 216298, name: "Angel"},
-    {adm: 345678, name: "Joy"},
-    {adm: 222204, name: "Anisa"},
-    {adm: 220678, name: "Neema"}
+    { adm: 216298, name: "Angel" },
+    { adm: 345678, name: "Joy" },
+    { adm: 222204, name: "Anisa" },
+    { adm: 220678, name: "Neema" }
 ];
 
 //print out the names of all students in bbit 2b using a loop
-bbit_2b.forEach(function(student){
-    console.log("Student: ",student.name);
+bbit_2b.forEach(function (student) {
+    console.log("Student: ", student.name);
 });
 
 //getting the keys of an objects as an array
@@ -137,8 +137,8 @@ console.log(document);
 const heading = document.querySelector("#mainHeading");
 console.log(heading);
 
-const previewImage = document.querySelector("img");
-console.log(previewImage);
+/*const previewImage = document.querySelector("img");
+console.log(previewImage);*/
 
 const aboutSection = document.getElementById("about");
 console.log(aboutSection);
@@ -149,8 +149,47 @@ console.log(allSections);
 const allNavLinks = document.querySelectorAll("nav a");
 console.log(allNavLinks);
 
-let aboutParagraph= document.querySelector("#about p");
+let aboutParagraph = document.querySelector("#about p");
 
 //change the text
 aboutParagraph.textContent = "This text was changed!";
 aboutParagraph.style.color = "red";
+
+
+//setting/setter - updating the page from js
+const previewImage = document.querySelector("img");
+console.log(previewImage);
+//vai the DOM 
+previewImage.setAttribute("title", "New Title of Image");
+previewImage.setAttribute("alt", "New alternate text for the Image");
+console.log(previewImage.alt);
+console.log(previewImage.title);
+
+//Event handling - events (user events -  click, key events, scroll)
+//get the element of interest - button with an id of changeTextBtn
+let changeTextBtn = document.querySelector("#changeTextBtn");
+let demoText = document.querySelector("#demoText");
+
+//we are handling the click event for the button with the id of changeTextBtn
+changeTextBtn.addEventListener("click", function (event) {
+    console.log("someone clicked me!");
+    demoText.textContent = "I have been changed when you clicked";
+    demoText.style.color = "orange";
+    demoText.style.fontSize = "16px";
+});
+
+//use case 2 
+let highlightSectionsBtn = document.querySelector("#highlightSectionsBtn");
+highlightSectionsBtn.addEventListener("click", function (event) {
+    //highlight all the sectons
+    //document.querySelector("#about").classList.toggle("section-highlight");
+
+    document.querySelectorAll("section").forEach(function (section) {
+        section.classList.toggle("section-highlight");
+    });
+});
+
+//get the text box with id nameInput
+document.querySelector("#nameInput").addEventListener("input", function (event) {
+    document.querySelector("#nameOutput").textContent = "Hello " + document.querySelector("#nameInput").value + "!";
+});
